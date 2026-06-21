@@ -1,0 +1,4 @@
+username,password,expected_title
+admin,admin123,MyCodeYatra
+testuser,testpass,MyCodeYatra
+invalid_user,wrongpass,Login - MyCodeYatra

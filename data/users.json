@@ -1,0 +1,18 @@
+[
+  {
+    "scenario": "Valid Admin Login",
+    "credentials": {
+      "username": "admin",
+      "password": "admin123"
+    },
+    "expected_title": "MyCodeYatra"
+  },
+  {
+    "scenario": "Invalid User Login",
+    "credentials": {
+      "username": "invalid_user",
+      "password": "wrongpassword"
+    },
+    "expected_title": "Login - MyCodeYatra"
+  }
+]

@@ -1,3 +1,5 @@
 source 'https://rubygems.org'
 
-# Add gems here
+gem 'selenium-webdriver'
+gem 'rspec'
+gem 'parallel_tests'
